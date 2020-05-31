@@ -2,4 +2,4 @@
 ### **GET STARTED**
 * frequently asked questions
 ### **CONFIGURATION**
-### **COMMANDS & PERMISSIONS**
+#### **COMMANDS & PERMISSIONS**
