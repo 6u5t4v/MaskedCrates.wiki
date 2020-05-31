@@ -1,5 +1,5 @@
-## INSTALLATION
-## GET STARTED
-### * frequently asked questions
-## CONFIGURATION
-## COMMANDS & PERMISSIONS
+**INSTALLATION**
+GET STARTED
+* frequently asked questions
+CONFIGURATION
+COMMANDS & PERMISSIONS
