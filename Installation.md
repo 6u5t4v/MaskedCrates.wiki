@@ -2,7 +2,7 @@
 **Step by step**
 1. Stop your server
 2. Place the maskedcrates-[vers].jar in your plugins folder
-3. Give players [permission](https://github.com/6u5t4v/MaskedCrates/wiki/commands&permissions)
+3. Give players [permission](https://github.com/6u5t4v/MaskedCrates/wiki/commands-&-permissions)
 4. Start your server
 5. Go to yourserver/plugins/maskedcrates/
 6. Configure configs to your likings.
