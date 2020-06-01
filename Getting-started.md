@@ -5,3 +5,5 @@ Shake Animation\
 ![Shake Animation](https://media.giphy.com/media/jRelPoA6V2hM8dvqFn/giphy.gif)\
 Pouch Animation\
 ![Pouch Animation](https://media.giphy.com/media/eiXhRl9eM02lytbpUr/giphy.gif)
+
+I will be adding more animations to the plugin aswell as a way of adding your own custom animations.
