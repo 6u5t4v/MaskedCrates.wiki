@@ -7,7 +7,7 @@ This plugin was made entirely for my upcoming minecraft server, so it was made t
 ***
 
 ### About
-MaskedCrates is a unique crates plugin that replaces the old static crates where players have to use a crate key to open *sigh*, thats wack. The concept is still the same though, with it takes a random reward depending on a chance set from a config and gives it too the player. With maskedcrates you open crates with in world animation, as show in the preview below
+MaskedCrates is a unique crates plugin that replaces the old static crates where players have to use a crate key to open *sigh*, thats wack. The concept is still the same though, with it take a random reward depending on a chance set from a config and gives it too the player. With maskedcrates you open crates with in world animation, as show in the preview below
 
 Shake Animation (looks better ingame)
 
