@@ -1,4 +1,4 @@
-#### **[Installation](https://github.com/6u5t4v/MaskedCrates/wiki/Installation)**
+### **[Installation](https://github.com/6u5t4v/MaskedCrates/wiki/Installation)**
 #### **Get Started**
 * frequently asked questions
 #### **Configuration**
