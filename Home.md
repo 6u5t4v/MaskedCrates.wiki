@@ -28,6 +28,4 @@ This plugin also supports tabcomplete, meaning players with the right permission
 * Lands support (beta)
 * Optimized
 
-Currently there is no official api for developers to use, but it will come in the future
-
-https://imgur.com/a/yhSLYF9
+Currently there is no official api for developers to use, but it will come in the future.
