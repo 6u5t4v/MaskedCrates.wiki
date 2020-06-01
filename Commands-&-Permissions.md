@@ -1,4 +1,4 @@
-`/crates show [player][br]
+`/crates show [player]\n
 Permission: maskedcrates.show<br>
 Permission: maskedcrates.show.other<br>
 Description: Open the menu that gives an overview over all available crates.`
