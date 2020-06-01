@@ -32,22 +32,22 @@ Message sent if no message is set for a reward in crates.yml\
 `DEFAULT_REWARD_MESSAGE: "&7You won &c{reward}&7 from &c{crate} &7crate."`\
 PLAYER_ALREADY_OPENING - Sent to the player/console if the player is already opening a crate\
 GAVE_CRATE - Sent to the crate giver, when giving a player a crate.\
-`SENDER_MESSAGES:`\
-`  PLAYER_ALREADY_OPENING: "&c{player} &7is already opening a crate"`\
-`  GAVE_CRATE: "&7You gave &c&n{player}&7 {amount}x &c&n{crate}&7 crate(s)."`
+> SENDER_MESSAGES:`\
+>   PLAYER_ALREADY_OPENING: "&c{player} &7is already opening a crate"`\
+>   GAVE_CRATE: "&7You gave &c&n{player}&7 {amount}x &c&n{crate}&7 crate(s)."`
 
 Message sent to damager if the player is opening a crate\
 `DAMAGE_CRATE_OPENER: "&7You cant hurt &c{player}&7, while they are opening crates"`\
 
 These are self explanatory :D\
-`COMMAND_USAGE:`\
-`  GIVE_USAGE: "&7Usage: &8/crates give <player> <crate> [amount]"`\
-`  GIVEALL_USAGE: "&7Usage: &8/crates giveall <crate> [amount]"`\
-`  CREATE_USAGE: "&7Usage: &8/crates create <crate>"`\
-`  OPEN_USAGE: "&7Usage: &8/crates open <crate> <player>"`\
+> COMMAND_USAGE:`\
+>   GIVE_USAGE: "&7Usage: &8/crates give <player> <crate> [amount]"`\
+>   GIVEALL_USAGE: "&7Usage: &8/crates giveall <crate> [amount]"`\
+>   CREATE_USAGE: "&7Usage: &8/crates create <crate>"`\
+>   OPEN_USAGE: "&7Usage: &8/crates open <crate> <player>"`\
 DENIED_OPENING_IN_ENEMY_LAND - Sent if world is not disabled & lands hook is enabled & opening in enemy land is enabled in config.yml\
-`LANDS_HOOK:`\
-`  DENIED_OPENING_IN_ENEMY_LAND: "&cYou cant open crates in land in which you're not trusted."`
+> LANDS_HOOK:`\
+>   DENIED_OPENING_IN_ENEMY_LAND: "&cYou cant open crates in land in which you're not trusted."`
 
 Message sent on "/crates" or "/crates help"
 ```
