@@ -1,4 +1,3 @@
-`
 Message sent to player who receives a crate\
 > PLAYER_RECEIVED_CRATE: "&7You have received {amount}x &c&n{crate}&7 crate(s)."\
 Message sent to player who attempts to open a crate while already opening\
@@ -57,4 +56,4 @@ Message sent on "/crates" or "/crates help"\
 >   - "&8- &7/crates reload"\
 >   - "&8- &7/crates open <crate> <player>"\
 >   - "&8- &7/crates give <player> <crate> [amount]"\
->   - "&8- &7/crates giveall <crate> [amount]"`
+>   - "&8- &7/crates giveall <crate> [amount]"
