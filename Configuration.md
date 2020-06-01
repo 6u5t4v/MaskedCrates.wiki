@@ -1,7 +1,7 @@
 Message sent to player who receives a crate\
-> PLAYER_RECEIVED_CRATE: "&7You have received {amount}x &c&n{crate}&7 crate(s)."\
+`PLAYER_RECEIVED_CRATE: "&7You have received {amount}x &c&n{crate}&7 crate(s)."`
 Message sent to player who attempts to open a crate while already opening\
-> ALREADY_OPENING: "&7You are already opening a crate"\
+`ALREADY_OPENING: "&7You are already opening a crate"`
 Message sent when player receives more items than slots free in inventory\
 > NO_INVENTORY_ROOM: "&7No room in inventory, dropping &c&n{amount}&7 items."\
 Message sent if player's inventory is full when trying to open crate\
