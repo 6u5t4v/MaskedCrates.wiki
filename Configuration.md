@@ -49,7 +49,7 @@ DENIED_OPENING_IN_ENEMY_LAND - Sent if world is not disabled & lands hook is ena
 `LANDS_HOOK:`\
 `  DENIED_OPENING_IN_ENEMY_LAND: "&cYou cant open crates in land in which you're not trusted."`
 
-Message sent on "/crates" or "/crates help"\
+Message sent on "/crates" or "/crates help"
 ```
 help:
   - "&8- &7/crates help"
