@@ -33,8 +33,8 @@ Message sent if no message is set for a reward in crates.yml\
 PLAYER_ALREADY_OPENING - Sent to the player/console if the player is already opening a crate\
 GAVE_CRATE - Sent to the crate giver, when giving a player a crate.\
 > SENDER_MESSAGES:\
->   PLAYER_ALREADY_OPENING: "&c{player} &7is already opening a crate"\
->   GAVE_CRATE: "&7You gave &c&n{player}&7 {amount}x &c&n{crate}&7 crate(s)."
+>    PLAYER_ALREADY_OPENING: "&c{player} &7is already opening a crate"\
+>    GAVE_CRATE: "&7You gave &c&n{player}&7 {amount}x &c&n{crate}&7 crate(s)."
 
 Message sent to damager if the player is opening a crate\
 `DAMAGE_CRATE_OPENER: "&7You cant hurt &c{player}&7, while they are opening crates"`\
