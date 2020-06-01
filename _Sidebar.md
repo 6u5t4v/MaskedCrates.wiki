@@ -3,6 +3,10 @@
 * [Updating the plugin](https://github.com/6u5t4v/MaskedCrates/wiki/Installation#updating-the-plugin)
 ### **Getting started**
 * Frequently asked questions
-### **Configuration**
+### **[Configuration](https://github.com/6u5t4v/MaskedCrates)**
+* [config.yml](https://github.com/6u5t4v/MaskedCrates/blob/master/config.yml)
+* [lang.yml](https://github.com/6u5t4v/MaskedCrates/blob/master/lang.yml)
+* [crates.yml](https://github.com/6u5t4v/MaskedCrates/blob/master/crates.yml)
+* [data.yml](https://github.com/6u5t4v/MaskedCrates/blob/master/data.yml)
 ### **[Commands & Permissions](https://github.com/6u5t4v/MaskedCrates/wiki/Commands-&-Permissions)**
 ### **Developer API**
