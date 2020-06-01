@@ -4,5 +4,5 @@
 ### **Getting started**
 * Frequently asked questions
 ### **Configuration**
-### **Commands & Permissions**
+### **[Commands & Permissions](https://github.com/6u5t4v/MaskedCrates/wiki/Commands-&-Permissions)**
 ### **Developer API**
