@@ -1,8 +1,8 @@
 ### **[Installation](https://github.com/6u5t4v/MaskedCrates/wiki/Installation)**
 * [First install](https://github.com/6u5t4v/MaskedCrates/wiki/Installation#first-install)
 * [Updating the plugin](https://github.com/6u5t4v/MaskedCrates/wiki/Installation#updating-the-plugin)
-### **Getting started**
-* Animations
+### **[Getting Started](https://github.com/6u5t4v/MaskedCrates/wiki/Getting-started)**
+* [Animations](https://github.com/6u5t4v/MaskedCrates/wiki/getting-started#animations)
 * Frequently asked questions
 ### **[Configuration](https://github.com/6u5t4v/MaskedCrates)**
 * [config.yml](https://github.com/6u5t4v/MaskedCrates/blob/master/config.yml)
