@@ -13,7 +13,6 @@ Shake Animation (looks better ingame)
 
 ![(shake animation)](https://media.giphy.com/media/jRelPoA6V2hM8dvqFn/giphy.gif)
 
-
 Currently you are limited to 2 premade animations, there will be added more over time and at some point also a way to create your own custom animations. 
 
 I highly priorities efficiency and optimization for servers, so it is as cheap on memory and cpu power as I can get it, when that is said, I want to tell you about some features and some upcoming features. First of all, when a player rightclicks with a crate in main hand, it will open the crate, if the player leftclicks with the crate a menu will show that previews all the rewards for that crate.
