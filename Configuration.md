@@ -56,4 +56,5 @@ Message sent on "/crates" or "/crates help"\
   - "&8- &7/crates reload"\
   - "&8- &7/crates open <crate> <player>"\
   - "&8- &7/crates give <player> <crate> [amount]"\
-  - "&8- &7/crates giveall <crate> [amount]"`
+  - "&8- &7/crates giveall <crate> [amount]"
+`
