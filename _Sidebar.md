@@ -1,10 +1,10 @@
 ### **[Installation](https://github.com/6u5t4v/MaskedCrates/wiki/Installation)**
-#### **Get Started**
+### **Get Started**
 * frequently asked questions
-#### **Configuration**
+### **Configuration**
 * config.yml
 * lang.yml
 * crates.yml
 * data.yml
-#### **Commands & Permissions**
-#### **Developer API**
+### **Commands & Permissions**
+### **Developer API**
