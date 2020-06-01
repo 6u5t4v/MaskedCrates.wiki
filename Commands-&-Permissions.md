@@ -2,6 +2,9 @@
 
 ***
 
+**IMPORTANT**
+To let players open crates by right-clicking and see crate rewards by left-clicking make sure the user have the permission: _maskedcrates.open_ (not maskedcrates.open.other)
+
 > Command: /crates show [player]\
 > Permission: maskedcrates.show\
 > Permission: maskedcrates.show.other\
