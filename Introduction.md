@@ -21,7 +21,7 @@ I highly priorities efficiency and optimized for servers, so it as cheap on memo
 This plugin also supports tabcomplete, meaning players with the right permissions can tab through all command arguments aswell as the crates for give commands.
 
 
-**Honourable Mentions**
+**Other stuff**
 * Animations
 * Customizable
 * Tabcompleter
