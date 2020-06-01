@@ -1,0 +1,4 @@
+# Animations
+Currently you are limited to the 2 premade animations, Shake and Pouch animation see preview below, the animations looks more smooth ingame depending on your server's tps.
+
+![Shake Animation](https://media.giphy.com/media/jRelPoA6V2hM8dvqFn/giphy.gif)Pouch Animation ![Pouch Animation](https://media.giphy.com/media/eiXhRl9eM02lytbpUr/giphy.gif)
