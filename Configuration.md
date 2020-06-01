@@ -34,10 +34,10 @@ PLAYER_ALREADY_OPENING - Sent to the player/console if the player is already ope
 GAVE_CRATE - Sent to the crate giver, when giving a player a crate.\
 > SENDER_MESSAGES:\
 >   PLAYER_ALREADY_OPENING: "&c{player} &7is already opening a crate"\
->   GAVE_CRATE: "&7You gave &c&n{player}&7 {amount}x &c&n{crate}&7 crate(s)."\
+>   GAVE_CRATE: "&7You gave &c&n{player}&7 {amount}x &c&n{crate}&7 crate(s)."
 
 Message sent to damager if the player is opening a crate\
-> DAMAGE_CRATE_OPENER: "&7You cant hurt &c{player}&7, while they are opening crates"\
+> DAMAGE_CRATE_OPENER: "&7You cant hurt &c{player}&7, while they are opening crates"
 
 These are self explanatory :D\
 >COMMAND_USAGE:\
@@ -47,7 +47,7 @@ These are self explanatory :D\
 >   OPEN_USAGE: "&7Usage: &8/crates open <crate> <player>"\
 DENIED_OPENING_IN_ENEMY_LAND - Sent if world is not disabled & lands hook is enabled & opening in enemy land is enabled in config.yml\
 > LANDS_HOOK:\
->   DENIED_OPENING_IN_ENEMY_LAND: "&cYou cant open crates in land in which you're not trusted."\
+>   DENIED_OPENING_IN_ENEMY_LAND: "&cYou cant open crates in land in which you're not trusted."
 
 Message sent on "/crates" or "/crates help"\
 > help:\
