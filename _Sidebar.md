@@ -1,4 +1,4 @@
-### **[Home](https://github.com/6u5t4v/MaskedCrates/wiki/home)
+### **[Home](https://github.com/6u5t4v/MaskedCrates/wiki/home)**
 
 ### **[Installation](https://github.com/6u5t4v/MaskedCrates/wiki/Installation)**
 * [First install](https://github.com/6u5t4v/MaskedCrates/wiki/Installation#first-install)
