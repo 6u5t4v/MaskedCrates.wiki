@@ -3,7 +3,7 @@
 ***
 
 **IMPORTANT**
-If "players-need-permission" option in config.yml is set to true the player needs maskedcrates.open_ to use crates.
+If "players-need-permission" option in config.yml is set to true then players needs _maskedcrates.open_ to use crates.
 
 > Command: /crates show [player]\
 > Permission: maskedcrates.show\
