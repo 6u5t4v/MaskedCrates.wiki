@@ -20,16 +20,14 @@ I highly priorities efficiency and optimized for servers, so it as cheap on memo
 
 This plugin also supports tabcomplete, meaning players with the right permissions can tab through all command arguments aswell as the crates for give commands.
 
-* Particles
+
+**Honourable Mentions**
 * Animations
 * Customizable
 * Tabcompleter
 * Configuration
-* Crates list menu
-* Crate rewards menu
-* Unique
+* Menus
 * Lands support (beta)
 * Optimized
-* OFFICIAL API COMING SOON
 
 https://imgur.com/a/yhSLYF9
