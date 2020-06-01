@@ -7,5 +7,5 @@
 * crates.yml
 * data.yml
 ### **Commands & Permissions**
-### **FAQ**
+### **Frequently asked questions**
 ### **Developer API**
