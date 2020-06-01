@@ -9,6 +9,25 @@ This plugin was made entirely for my upcoming minecraft server, so it was made t
 ### About
 MaskedCrates is a unique crates plugin that replaces the old static crates where players have to use a crate key to open *sigh*, thats wack. The concept is still the same though, with it takes a random reward depending on a chance set from a config and gives it too the player. With maskedcrates you open crates with in world animation, as show in the preview below
 
-https://imgur.com/Sx3ubMs
+https://imgur.com/Sx3ubMs (shake animation)
 
 Currently you are limited to the 2 premade animations, there will be added more over time and at some point also a way to create your own custom animations. 
+
+**features:**
+I highly priorities efficiency and optimized for servers, so it as cheap on memory and cpu power as I can get it, when that is said, I want to tell you about some features and some upcoming features. First of all, when a player rightclicks with a crate in main hand, it will open the crate, if the player leftclicks with the crate a menu will show that previews all the rewards for that crate.
+
+This plugin also supports tabcomplete, meaning players with the right permissions can tab through all command arguments aswell as the crates for give commands.
+
+* Particles
+* Animations
+* Customizable
+* Tabcompleter
+* Configuration
+* Crates list menu
+* Crate rewards menu
+* Unique
+* Lands support (beta)
+* Optimized
+* OFFICIAL API COMING SOON
+
+https://imgur.com/a/yhSLYF9
