@@ -12,4 +12,4 @@
 * [crates.yml](https://github.com/6u5t4v/MaskedCrates/blob/master/crates.yml)
 * [data.yml](https://github.com/6u5t4v/MaskedCrates/blob/master/data.yml)
 ### **[Commands & Permissions](https://github.com/6u5t4v/MaskedCrates/wiki/Commands-&-Permissions)**
-### **Developer API**
+### **[Developer API](https://github.com/6u5t4v/MaskedCrates/wiki/Developer-API)**
