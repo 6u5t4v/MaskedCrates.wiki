@@ -11,7 +11,7 @@ _Note: I will be adding more animations to the plugin aswell as a way of adding 
 # Reward Actions
 Reward actions is actions that happens when player gets a reward from a crate. There is a set of actions that can be used to make your experience with MaskedCrates much easier and more convenient.
  
-* [item]
+### [item]
 Do you want to give the user an item? the [item] action requires a material and an amount which is done like: "_[item] DIAMOND_SWORD,1_". The first value after the action should be the material which should be the spigot material [HERE](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Seperated with a "," the amount of items is specified, this has too be a whole number.
 
 (optional) you can specify a custom displayname for the item by adding ",displayname:<name>" which should also be seperate with a "," (you can use colorcodes, but rgb for 1.16 users is not yet supported). The action should look like this: "_[item] DIAMOND_SWORD,1,displayname:&cGod Sword_"
