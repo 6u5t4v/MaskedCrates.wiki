@@ -7,6 +7,10 @@ Pouch Animation\
 ![Pouch Animation](https://media.giphy.com/media/eiXhRl9eM02lytbpUr/giphy.gif)
 
 _Note: I will be adding more animations to the plugin aswell as a way of adding your own custom animations. The latest version of the plugin dont have any form of customization for animations, but this will be added in a later version._
+***
+# Reward Actions
+
+
 
 ***
 
