@@ -7,7 +7,9 @@ Pouch Animation\
 ![Pouch Animation](https://media.giphy.com/media/eiXhRl9eM02lytbpUr/giphy.gif)
 
 _Note: I will be adding more animations to the plugin aswell as a way of adding your own custom animations. The latest version of the plugin dont have any form of customization for animations, but this will be added in a later version._
+
 ***
+
 # Reward Actions
 Reward actions is actions that happens when player gets a reward from a crate. There is a set of actions that can be used to make your experience with MaskedCrates much easier and more convenient.
  
@@ -18,13 +20,11 @@ Do you want to give the user an item? the [item] action requires a material and 
 
 (optional) you can also add enchantments to the item by adding ",enchants[<vanilla_enchantment>:level]". The enchantment has too be the vanilla enchant see list [HERE](https://www.digminecraft.com/lists/enchantment_list_pc.php). To specify multiple enchantment just add more using ";" to seperate them. The item should look like this now: "_[item] DIAMOND_SWORD,1,displayname:&cGod Sword,enchants[sharpness:6;unbreaking:3]_"
 
-* [money]
-
-
-* [console]
-* [player]
-* [xp]
-* [crate]
+### [money]
+### [console]
+### [player]
+### [xp]
+### [crate]
 
 ***
 
